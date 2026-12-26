@@ -1,0 +1,4 @@
+# Shared by the command-line detector and the Streamlit app.
+numpy~=2.0                    # For numerical computations
+opencv-python-headless~=4.10  # For image processing
+scikit-image~=0.24            # For additional image processing functions (e.g., SSIM)
