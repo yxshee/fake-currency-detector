@@ -19,6 +19,10 @@ python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\ac
 pip install -r requirements.txt
 ```
 
+If you only need `detect` and `evaluate`, replace the last command with
+`pip install -r requirements-cli.txt`. This skips Streamlit. You can add the app
+later by running `pip install -r requirements.txt` in the same environment.
+
 Check one of the sample notes from the command line:
 
 ```bash
